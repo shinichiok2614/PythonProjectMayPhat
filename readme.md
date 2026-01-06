@@ -1,10 +1,5 @@
 # Cuộn kích từ máy phát
 
-**User:** shinichiok kudo (phuonghoangit2614@gmail.com)  
-**Created:** 1/6/2026 9:43:04  
-**Updated:** 1/6/2026 10:52:59  
-**Exported:** 1/6/2026 13:44:14  
-**Link:** [https://chatgpt.com/c/695c76ae-1300-8324-8980-3a75c3f32051](https://chatgpt.com/c/695c76ae-1300-8324-8980-3a75c3f32051)  
 
 ## Response:
 **Cuộn kích từ trong máy phát điện** là bộ phận dùng để **tạo ra từ trường** cho máy phát, nhờ đó máy mới có thể biến **cơ năng → điện năng**.
